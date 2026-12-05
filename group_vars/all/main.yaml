@@ -19,3 +19,19 @@
 # rabbitmq_user: "{{ vault_rabbitmq_user }}"
 # rabbitmq_password: "{{ vault_rabbitmq_password }}"
 
+mysql_root_password: RoboShop@1
+rabbitmq_user: roboshop
+rabbitmq_password: roboshop123
+shipping_db_user: shipping
+shipping_db_password: RoboShop@1
+
+domain: daws92s.store
+mongodb_host: mongodb-{{ env }}.daws92s.store
+redis_host: redis-{{ env }}.daws92s.store
+mysql_host: mysql-{{ env }}.daws92s.store
+rabbitmq_host: rabbitmq-{{ env }}.daws92s.store
+catalogue_host: catalogue.backend-alb-{{ env }}.daws92s.store
+user_host: user.backend-alb-{{ env }}.daws92s.store
+cart_host: cart.backend-alb-{{ env }}.daws92s.store
+shipping_host: shipping.backend-alb-{{ env }}.daws92s.store
+payment_host: payment.backend-alb-{{ env }}.daws92s.store
